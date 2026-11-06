@@ -4,3 +4,7 @@ Gemini, when I asked about taking TPMSTempNet in the direction of being able to 
 
 > However, this exact SDR/TPMS topology is highly viable for a different public safety application: Urban Heat Island mapping.
 Because asphalt absorbs and retains solar radiation, tracking the slow, ambient temperature rise of hundreds of parked tires across a city could give meteorologists incredibly granular, block-by-block data on heatwave intensity at the street level—something traditional weather stations cannot measure.
+
+# Note on garaged/indoor-stored vehicles
+
+The logic only avoids TPMS temperature readings at the extremes, so if you find your garaged/indoor-stored vehicle's temperature to be too mildly-inconsistent to neighbors' actual weather stations (when you read the [TPMS INTERCEPT] terminal prints, not running as a daemon), you may opt to remove its -R <###> entry from the weewx.conf `cmd =` line. Only do this if your vehicle is the only one parking nearby of that kind. ([number:device legend here](https://github.com/merbanan/rtl_433#running)
