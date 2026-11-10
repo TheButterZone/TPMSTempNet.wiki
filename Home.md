@@ -8,3 +8,6 @@ Because asphalt absorbs and retains solar radiation, tracking the slow, ambient 
 # Note on garaged/indoor-stored vehicles
 
 The logic only avoids TPMS temperature readings at the extremes, so if you find your garaged/indoor-stored vehicle's temperature to be too mildly-inconsistent to neighbors' actual weather stations (when you read the [TPMS INTERCEPT] terminal prints, not running as a daemon), you may opt to minus its -R <###> entry from the weewx.conf `cmd =` line, eg. `-R -<###>` (versus removing it entirely; it's easier to remove the - than to figure out what to replace). Only do this if your vehicle is the only one parking nearby of that kind. ([number:device legend here](https://github.com/merbanan/rtl_433#running))
+
+# Security system?
+If you run in terminal instead of the daemon & enable terminal bell/sound? `/path/to/weewxd /path/to/weewx.conf | awk '{print $0; printf "\a"}'`
